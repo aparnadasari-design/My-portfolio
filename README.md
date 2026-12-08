@@ -13,4 +13,4 @@ Responsive portfolio built with HTML5, CSS3 and JavaScript (ES6+).
 Open `index.html` in a browser.
 
 ## Live Demo
-Add your link here after deployment.
+https://aparnadasari-design.github.io/My-portfolio/
